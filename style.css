@@ -4,8 +4,8 @@ font-family: Arial, sans-serif;
 margin: 0;
 padding: 20px;
 text-align: center;
-background-color: #1A1A1A; 
-color: #FFB6C1; 
+background-color: #FAF7F2; 
+color: #4B3621; 
 }
 .logo 
 {
@@ -17,7 +17,7 @@ filter: grayscale(20%);
 .introduccion {
             margin: 20px 0;
             padding: 20px;
-            background-color: rgba(17, 102, 17, 0.3);
+            background-color: #A52A2A;
             border-radius: 10px;
         }
         .navigation {
@@ -27,21 +27,22 @@ filter: grayscale(20%);
             gap: 10px;
         }
         .button {
-            padding: 10px 20px;
-            background-color: #116611;
-            color: #FFB6C1;
-            text-decoration: none;
-            border-radius: 5px;
-            transition: all 0.3s;
-            border: 2px solid #FFB6C1;
-        }
-        .button:hover {
-            background-color: #FFB6C1;
-            color: #1A1A1A;
-         }
+     padding: 10px 20px;
+    background-color: #116611;
+    color: #FFB6C1;
+     text-decoration: none;
+     border-radius: 5px;
+      transition: all 0.3s;
+ border: 2px solid #FFB6C1;
+ }
+.button:hover 
+ {
+ background-color: #FFB6C1;
+ color: #1A1A1A;
+ }
 h1 
 {
-color: #FFB6C1;
+color: #A9A9A9;
 text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
 }
 p 
@@ -55,4 +56,12 @@ color: #D3D3D3;
 img[src$="png"]
 {
 	width: 15%;
+}
+.color
+{
+  color: black;
+}
+.com
+{
+    color: red;
 }
